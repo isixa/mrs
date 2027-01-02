@@ -105,7 +105,7 @@ if (divisor == 0) {
 ### while
 
 $\textrm{\textcolor{blue}{while}}$ $isHungry$ $\textrm{\textcolor{blue}{do}}$ <br>
-&emsp; $eatSomthing()$ <br>
+&emsp; $eatSomething()$ <br>
 &emsp; $\textrm{\textcolor{brown}{if}}$ $\lnot isThirsty$ $\textrm{\textcolor{brown}{then}}$ <br>
 &emsp; &emsp; $\textrm{\textcolor{blue}{continue}}$ <br>
 &emsp; $\textrm{\textcolor{brown}{end\ if}}$ <br>
@@ -115,7 +115,7 @@ $\textrm{\textcolor{blue}{end\ while}}$
 while 반복문입니다. 아래는 C언어 구현 예시입니다.
 ``` C
 while (isHungry) {
-  eatSomthing();
+  eatSomething();
   if (!isThirsty) {
     continue;
   }

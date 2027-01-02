@@ -16,11 +16,11 @@ $\mathsf{Position} := \mathsf{NaturalNumber}^{2}$
 
 `TypeDefinition-Node`
 
-$\mathsf{Node} := \mathsf{NaturalTuple} \cup \left\\{\oslash\right\\} \pod{\oslash \not\in \mathsf{NaturalTuple}}$
+$\mathsf{Node} := \mathsf{NaturalTuple}$
 
-`TypeDefinition-Schedule`
+`TypeDefinition-NodeMatrix`
 
-$\mathsf{Schedule} := \mathsf{Position} \rightarrow \mathsf{Node}$
+$\mathsf{NodeMatrix} := \mathsf{Position} \rightarrow \left[\mathsf{Node} \cup \left\\{\oslash\right\\} \right] \pod{\oslash \not\in \mathsf{NaturalTuple}}$
 
 `TypeDefinition-Boolean`
 

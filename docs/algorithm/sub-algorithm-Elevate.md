@@ -3,16 +3,16 @@
 ## Pseudocode
 
 > $\mathrm{\textcolor{green}{algorithm}}$ $Elevate$ $\textrm{\textcolor{green}{is}}$ <br>
-> $\textrm{\textcolor{green}{input:}}$ $srcSchedule \in \mathsf{Schedule}$, $srcRow \in \mathsf{NaturalNumber}$, $column \in \mathsf{NaturalNumber}$, $dstRow \in \mathsf{NaturalNumber}$ <br>
-> $\textrm{\textcolor{green}{output:}}$ $dstSchedule \in \mathsf{Schedule}$ <br>
+> $\textrm{\textcolor{green}{input:}}$ $srcSchedule \in \mathsf{NodeMatrix}$, $srcRow \in \mathsf{NaturalNumber}$, $column \in \mathsf{NaturalNumber}$, $dstRow \in \mathsf{NaturalNumber}$ <br>
+> $\textrm{\textcolor{green}{output:}}$ $dstSchedule \in \mathsf{NodeMatrix}$ <br>
 > <br>
-> &emsp; $S := dstSchedule$ <br>
+> &emsp; $S_{\in\mathsf{NodeMatrix}} := dstSchedule$ <br>
 > &emsp; $S \leftarrow srcSchedule$ <br>
 > <br>
-> &emsp; $targetNode_{\in \mathsf{Node}} \leftarrow S_{srcRow,column}$ <br>
-> &emsp; $\textrm{\textcolor{brown}{if}}$ $targetNode = \oslash$ $\textrm{\textcolor{brown}{then}}$ <br>
+> &emsp; $\textrm{\textcolor{brown}{if}}$ $S_{srcRow,column} = \oslash$ $\textrm{\textcolor{brown}{then}}$ <br>
 > &emsp; &emsp; $\textrm{\textcolor{green}{return}}$ <br>
 > &emsp; $\textrm{\textcolor{brown}{end\ if}}$ <br>
+> &emsp; $targetNode_{\in \mathsf{Node}} \leftarrow S_{srcRow,column}$ <br>
 > <br>
 > &emsp; $\textrm{\textcolor{brown}{if}}$ $targetNode_{1} = 0$ $\textrm{\textcolor{brown}{then}}$ <br>
 > &emsp; &emsp; $currentDay_{\in \mathsf{NaturalNumber}} \leftarrow targetNode_{2}$ <br>

@@ -1,6 +1,6 @@
 # Sub-Algorithm GetNodePos
 
-## Pseudocode
+## Algorithm
 
 > $\mathrm{\textcolor{green}{algorithm}}$ $GetNodePos$ $\textrm{\textcolor{green}{is}}$ <br>
 > $\textrm{\textcolor{green}{input:}}$ $schedule \in \mathsf{NodeMatrix}$, $targetNode \in \mathsf{Node}$ <br>

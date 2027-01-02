@@ -1,6 +1,6 @@
 # Sub-Algorithm Shift
 
-## Pseudocode
+## Algorithm
 
 > $\mathrm{\textcolor{green}{algorithm}}$ $Shift$ $\textrm{\textcolor{green}{is}}$ <br>
 > $\textrm{\textcolor{green}{input:}}$ $srcSchedule \in \mathsf{NodeMatrix}$, $row \in \mathsf{NaturalNumber}$, $srcColumn \in \mathsf{NaturalNumber}$, $dstColumn \in \mathsf{NaturalNumber}$ <br>

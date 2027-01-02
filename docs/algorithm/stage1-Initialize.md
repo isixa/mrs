@@ -1,6 +1,6 @@
 # Stage1 Initialize
 
-## Pseudocode
+## Algorithm
 
 $$
 \forall (r,c) \in \mathsf{Position}\ \left[ (Schedule_{1})_{r,c} = \oslash \right]

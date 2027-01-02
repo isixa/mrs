@@ -3,7 +3,7 @@
 ## Pseudocode
 
 > $\mathrm{\textcolor{green}{algorithm}}$ $GetNodePos$ $\textrm{\textcolor{green}{is}}$ <br>
-> $\textrm{\textcolor{green}{input:}}$ $schedule \in \mathsf{Schedule}$, $targetNode \in \mathsf{Node}$ <br>
+> $\textrm{\textcolor{green}{input:}}$ $schedule \in \mathsf{NodeMatrix}$, $targetNode \in \mathsf{Node}$ <br>
 > $\textrm{\textcolor{green}{output:}}$ $(row, column) \in \mathsf{Position}$ <br>
 > &emsp; $row \leftarrow 0$ <br>
 > &emsp; $\textrm{\textcolor{brown}{while}}$ $\mathrm{true}$ $\textrm{\textcolor{brown}{do}}$ <br>

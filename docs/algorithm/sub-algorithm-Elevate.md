@@ -5,7 +5,6 @@
 > $\mathrm{\textcolor{green}{algorithm}}$ $Elevate$ $\textrm{\textcolor{green}{is}}$ <br>
 > $\textrm{\textcolor{green}{input:}}$ $srcSchedule \in \mathsf{NodeMatrix}$, $srcRow \in \mathsf{NaturalNumber}$, $column \in \mathsf{NaturalNumber}$, $dstRow \in \mathsf{NaturalNumber}$ <br>
 > $\textrm{\textcolor{green}{output:}}$ $dstSchedule \in \mathsf{NodeMatrix}$ <br>
-> <br>
 > &emsp; $S_{\in\mathsf{NodeMatrix}} := dstSchedule$ <br>
 > &emsp; $S \leftarrow srcSchedule$ <br>
 > <br>

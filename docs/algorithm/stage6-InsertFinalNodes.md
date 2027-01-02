@@ -7,9 +7,13 @@ $$
 $$
 
 $$
+0 \leq h_{\in\mathsf{NaturalNumber}} < ScheduleHeight_{5}
+$$
+
+$$
 Schedule_{6} =
 \begin{cases}
-\left( Schedule_{5} \right)_{h,0} & (h,0) \pod{0 \leq h_{\in\mathsf{NaturalNumber}} < ScheduleHeight_{5}}
+\left( Schedule_{5} \right)_{h,0} & (h,0)
 \\
 (2,f) & (ScheduleHeight_{5} + FinalInterval + f - 1, 0)
 \\

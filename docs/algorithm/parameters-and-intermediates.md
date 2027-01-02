@@ -48,9 +48,9 @@ $BlockSize \mid DayCount$
 
 ## Intermediate Declaration
 
-`IntermediateDeclaration-ScheduleTable`
+`IntermediateDeclaration-Schedule`
 
-$ScheduleTable_{s} \in \mathsf{Schedule} \pod{s \in \left\\{ 1,\dots,7 \right\\}}$
+$Schedule_{s} \in \mathsf{NodeMatrix} \pod{s \in \left\\{ 1,\dots,7 \right\\}}$
 
 `IntermediateDeclaration-ScheduleHeight`
 

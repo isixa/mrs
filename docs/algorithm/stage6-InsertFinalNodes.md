@@ -9,7 +9,7 @@ $$
 $$
 Schedule_{6} =
 \begin{cases}
-(Schedule_{5})_{h,0} & (h,0) \pod{0 \leq h < ScheduleHeight_{5}}
+\left( Schedule_{5} \right)_{h,0} & (h,0) \pod{0 \leq h_{\in\mathsf{NaturalNumber}} < ScheduleHeight_{5}}
 \\
 (2,f) & (ScheduleHeight_{5} + FinalInterval + f - 1, 0)
 \\

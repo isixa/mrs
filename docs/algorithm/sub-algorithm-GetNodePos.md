@@ -12,6 +12,6 @@
 > &emsp; &emsp; &emsp; &emsp; $\textrm{\textcolor{green}{return}}$ <br>
 > &emsp; &emsp; &emsp; $\textrm{\textcolor{orange}{end\ if}}$ <br>
 > &emsp; &emsp; $\textrm{\textcolor{blue}{end\ for}}$ <br>
-> &emsp; $row \leftarrow row + 1$ <br>
-> &emsp; $\textrm{\textcolor{brown}{end\ while}}$
+> &emsp; &emsp; $row \leftarrow row + 1$ <br>
+> &emsp; $\textrm{\textcolor{brown}{end\ while}}$ <br>
 > $\textrm{\textcolor{green}{return}}$
